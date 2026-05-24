@@ -1,0 +1,116 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    font-family: "Jim Nightshade", cursive;
+    background-color: #111111;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+    position: fixed;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.logo{
+    color: #d4af37;
+    font-size: 35px;
+}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+    font-size: 25px;
+}
+
+.nav-links a:hover{
+    color: #d4af37;
+}
+
+/* HERO */
+.hero{
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 80px;
+    gap: 80px;
+    background-image: 
+    
+        url("assets/img/barber-fondo3.avif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-text{
+    flex: 1;
+    max-width: 600px;
+}
+
+.hero-text h1{
+    font-size: 75px;
+    margin-bottom: 20px;
+    line-height: 1.1;
+}
+
+.hero-text p{
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #cfcfcf;
+    max-width: 500px;
+}
+
+/* IMAGEN */
+.hero-image{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img{
+    width: 100%;
+    margin-top: 70px;
+    max-width: 550px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+}
+
+/* BUTTON */
+.hero-text button{
+    padding: 15px 40px;
+    border: none;
+    border-radius: 8px;
+    background-color: #d4af37;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-text button:hover{
+    transform: scale(1.05s);
+}
